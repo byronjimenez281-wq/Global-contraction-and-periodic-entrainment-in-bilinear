@@ -1,0 +1,11 @@
+Ring perturbation terminal error 0.010099389336604203 asymptotic bound 0.03833333333333334
+Running 3 cycle
+Running 10 complete
+Running 10 hierarchy
+Running 25 partial
+Running 25 sparse
+Running 50 complete
+Running 50 stress
+Running 100 cycle
+Running 100 sparse
+Running 500 stress

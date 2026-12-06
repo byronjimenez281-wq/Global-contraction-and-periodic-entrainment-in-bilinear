@@ -1,0 +1,1 @@
+Independent check of all 10 retained data cases and weights passed.
