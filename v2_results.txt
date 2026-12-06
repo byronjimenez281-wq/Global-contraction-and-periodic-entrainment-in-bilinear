@@ -1,0 +1,15 @@
+Recorded stdout from the completed version-2 numerical run (before appending the LaTeX table-export step):
+Ring perturbation terminal error 0.010099389336604203 asymptotic bound 0.03833333333333334
+Running 3 cycle
+Running 10 complete
+Running 10 hierarchy
+Running 25 partial
+Running 25 sparse
+Running 50 complete
+Running 50 stress
+Running 100 cycle
+Running 100 sparse
+Running 500 stress
+All version 2 checks passed. Max residual 8.659144999812407e-13 max tolerance discrepancy 1.6825768112127548e-08
+
+A subsequent full run through run_all.py completed the three original scripts and reached the 500-state case in v2_checks.py before the execution time limit. The complete CSV and the 500-state parameters from the successful run were retained. The interrupted 500-state trajectory archive was regenerated with the original BDF settings and checked independently. The table-export step was separately checked against those CSV values.

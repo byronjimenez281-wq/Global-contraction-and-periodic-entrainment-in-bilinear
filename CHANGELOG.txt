@@ -1,0 +1,17 @@
+Version 2.0.0 (2026-12-05)
+- Retains all seven original theorem results, two-state sensitivity formulas,
+  reciprocal-network proof and periodic examples; fixes the reciprocity statement
+  for zero coefficients in the general network. Renumbers theorems after moving
+  the main global-stability result earlier in the text.
+- Adds topology-independent positive equilibrium stability, the sharp relative
+  energy rate, residual certification, and an equilibrium spectral bound.
+- Adds exact LP feasibility and sufficient attainment under strong connectivity,
+  nonattainment example, refined boxes, and eventual relative-infinity contraction.
+- Adds mean contraction, an explicit periodic ring example, disturbance bounds,
+  and relative tracking without reciprocity under a quantified slow-input condition.
+- Adds ten network realizations up to 500 states, nine forcing combinations,
+  original regression checks and numerical comparisons with raw data and scripts.
+- Adds comparison against selected related work, including Sontag's 2026 preprint;
+  no priority or exhaustive novelty claim.
+- Keeps J and N as mathematical labels in the two-state numerical illustration.
+- Keeps the earlier DOI as a cross-version reference; no new DOI invented.

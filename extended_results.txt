@@ -1,0 +1,4 @@
+Network equilibrium: [0.43059776 0.19935099 0.45918042]
+Maximum sensitivity discrepancy: 5.0641491000646965e-11
+Scaling residual: [-1.11022302e-16 -2.77555756e-17]
+All extension checks passed.

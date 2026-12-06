@@ -1,0 +1,8 @@
+Cycle products: (np.float64(3.0), np.float64(1.5))
+Margins: [0.5 0.7 0.4] rate: 0.3999999999999999
+Maximum logarithmic norm at cube vertices: -0.39999999999999947
+Equilibrium: [0.43546935 0.208923   0.4192523 ]
+Maximum stationary residual: 8.404388296412435e-14
+Pairs checked: 28
+Maximum sampled excess over envelope: 0.0
+All nonreciprocal checks passed.
